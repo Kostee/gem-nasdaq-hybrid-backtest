@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw data - may be licensed or too large
+data_raw/
+
+# Optional generated large/intermediate files
+outputs/trades/
+outputs/tables/*_monthly.csv
+
+# Keep final reports and charts
+!outputs/
+!outputs/tables/
+!outputs/tables/summary_all_cost_models.csv
+!outputs/tables/summary_report.csv
+!outputs/tables/gem_signal_audit.csv
+!outputs/reports/
+!outputs/reports/summary_report.md
+!outputs/charts/
+
+# Logs
+*.log

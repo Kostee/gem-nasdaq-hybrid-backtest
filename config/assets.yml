@@ -1,0 +1,38 @@
+start_date: "1999-03-04"
+end_date: "2026-06-15"
+base_currency: "USD"
+frequency: "monthly"
+
+assets:
+  msci_acwi:
+    name: "MSCI ACWI Net Return USD"
+    yahoo_ticker: "^892400-USD-NETR"
+    value_type: "net_return_index_usd"
+
+  sp500:
+    name: "S&P 500 Total Return"
+    yahoo_ticker: "^SP500TR"
+    value_type: "total_return_index_usd"
+
+  nasdaq100:
+    name: "NASDAQ-100 Total Return"
+    yahoo_ticker: "^XNDX"
+    fred_series: "NASDAQXNDX"
+    value_type: "gross_total_return_index_usd"
+    first_reliable_date: "1999-03-04"
+
+  developed_markets:
+    name: "MSCI World Net Return USD"
+    yahoo_ticker: "^990100-USD-NETR"
+    value_type: "net_return_index_usd"
+
+  emerging_markets:
+    name: "MSCI Emerging Markets Net Return USD"
+    yahoo_ticker: "^891800-USD-NETR"
+    value_type: "net_return_index_usd"
+
+  bonds:
+    name: "Vanguard Total Bond Market Index Fund Investor Shares"
+    yahoo_ticker: "VBMFX"
+    benchmark: "Bloomberg U.S. Aggregate Float Adjusted Index"
+    value_type: "mutual_fund_adjusted_close_total_return_proxy"

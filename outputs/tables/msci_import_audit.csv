@@ -1,0 +1,4 @@
+asset,source_file,used_sheet,date_col_index,value_col_index,raw_rows,monthly_rows,first_raw_date,last_raw_date,first_monthly_date,last_monthly_date,first_monthly_value,last_monthly_value
+msci_acwi,data_raw\msci_manual\msci_acwi.xls,History Index,0,1,306,306,2000-12-29,2026-05-29,2000-12-31,2026-05-31,100.0,625.618
+developed_markets,data_raw\msci_manual\msci_world.xls,History Index,0,1,306,306,2000-12-29,2026-05-29,2000-12-31,2026-05-31,2487.613,15695.465
+emerging_markets,data_raw\msci_manual\msci_emerging_martkets.xls,History Index,0,1,306,306,2000-12-29,2026-05-29,2000-12-31,2026-05-31,100.0,962.857

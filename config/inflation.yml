@@ -1,0 +1,13 @@
+inflation:
+  country: "US"
+  source: "FRED"
+  default_series: "CPIAUCSL"
+  alternative_series: "CPIAUCNS"
+  description: "US CPI-U All Items, monthly"
+  adjustment_mode: "cpi_level_ratio"
+
+contributions:
+  base_monthly_contribution: 100.0
+  base_currency: "USD"
+  inflation_adjusted: true
+  contribution_timing: "month_start"

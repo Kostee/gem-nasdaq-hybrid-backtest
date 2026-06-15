@@ -1,0 +1,16 @@
+initial_capital: 0.0
+
+contributions:
+  enabled: true
+  base_monthly_contribution: 100.0
+  inflation_adjusted: true
+  inflation_series: "CPIAUCSL"
+
+calendar:
+  rebalance_frequency: "monthly"
+  signal_lookback_months: 12
+  signal_execution_lag_months: 1
+
+start_policy:
+  require_all_assets_available: true
+  require_lookback_history: true
